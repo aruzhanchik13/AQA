@@ -1,4 +1,4 @@
-package org.grouping;
+package grouping;
 
 import org.testng.annotations.Test;
 import static org.testng.Assert.assertTrue;

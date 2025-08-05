@@ -4,21 +4,21 @@
         <parameter name="email" value="aruzhanhik13@gmail.com"/>
         <parameter name="password" value="sasalele"/>
         <classes>
-            <class name="org.dataprovider.LoginParametersTest"/>
+            <class name="dataprovider.LoginParametersTest"/>
         </classes>
     </test>
     <test name="Login Test 2">
         <parameter name="email" value="aruzhanchik10@gmail.com"/>
         <parameter name="password" value="sasalele"/>
         <classes>
-            <class name="org.dataprovider.LoginParametersTest"/>
+            <class name="dataprovider.LoginParametersTest"/>
         </classes>
     </test>
     <test name="Login Test 3">
         <parameter name="email" value="aruzhanchik9@gmail.com"/>
         <parameter name="password" value="sasalele"/>
         <classes>
-            <class name="org.dataprovider.LoginParametersTest"/>
+            <class name="dataprovider.LoginParametersTest"/>
         </classes>
     </test>
 </suite>

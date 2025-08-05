@@ -1,4 +1,4 @@
-package org.parallelismus;
+package parallelismus;
 
 import static org.testng.Assert.assertTrue;
 

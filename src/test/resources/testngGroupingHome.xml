@@ -7,7 +7,7 @@
             </run>
         </groups>
         <classes>
-            <class name="org.grouping.Groups"/>
+            <class name="grouping.Groups"/>
         </classes>
     </test>
     <test name="Second Group">
@@ -17,7 +17,7 @@
             </run>
         </groups>
         <classes>
-            <class name="org.grouping.Groups"/>
+            <class name="grouping.Groups"/>
         </classes>
     </test>
 </suite>

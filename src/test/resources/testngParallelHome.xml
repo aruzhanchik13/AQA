@@ -2,8 +2,8 @@
 <suite name="Parallel Suite" parallel="classes" thread-count="2">
     <test name="Parallel Test">
         <classes>
-            <class name="org.parallelismus.ParallelClass1"/>
-            <class name="org.parallelismus.ParallelClass2"/>
+            <class name="parallelismus.ParallelClass1"/>
+            <class name="parallelismus.ParallelClass2"/>
         </classes>
     </test>
 </suite>
