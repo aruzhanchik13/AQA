@@ -3,6 +3,8 @@ package lesson18;
 
 
 import io.github.bonigarcia.wdm.WebDriverManager;
+import io.qameta.allure.Epic;
+import jdk.jfr.Description;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
@@ -34,7 +36,8 @@ public class AuthTests {
         Thread.sleep(1000);
         driver.quit();
     }
-
+    @Description("This is tests for authentication")
+    @Epic("Epic 1.1")
     // TU01
     @Test
     public void testValidLogin() throws InterruptedException {
