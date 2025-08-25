@@ -33,7 +33,7 @@
        <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
         <artifactId>selenium-java</artifactId>
-        <version>4.32.0</version>
+        <version>4.11.0</version>
       </dependency>
 
     <dependency>
@@ -133,7 +133,15 @@
       <artifactId>selenide</artifactId>
       <version>7.3.2</version>
     </dependency>
+
+    <dependency>
+      <groupId>io.appium</groupId>
+      <artifactId>java-client</artifactId>
+      <version>8.5.1</version>
+    </dependency>
   </dependencies>
+
+
 
   <build>
     <plugins>
